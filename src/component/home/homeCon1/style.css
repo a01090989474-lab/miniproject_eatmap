@@ -1,0 +1,36 @@
+.main_con1 {
+  width: 100%;
+  padding: 80px 0;
+}
+
+.main_con1 .inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.main_con1 h2 {
+  font-size: 26px;
+  font-weight: 700;
+  position: relative;
+  padding-left: 32px;
+}
+
+.main_con1 .inner ul {
+  display: flex; /* 가로로 나열 */
+  flex-wrap: nowrap; /* 화면이 좁아지면 다음 줄로 넘김 */
+  gap: 50px; /* 아이템 사이의 간격 */
+  padding: 10px;
+}
+.main_con1 .inner ul li {
+  cursor: pointer;
+  text-align: center;
+}
+.main_con1 .inner ul li img {
+  border-radius: 20px;
+}
+.main_con1 .inner ul li span {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+}

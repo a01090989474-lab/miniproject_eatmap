@@ -1,0 +1,133 @@
+/* ===============================
+   비주얼 섹션
+================================ */
+#visual {
+  width: 100%;
+  /* width: 1920px; */
+  height: 600px;
+  position: relative;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  #visual {
+    height: 420px;
+  }
+}
+
+/* ===============================
+   Swiper 기본
+================================ */
+#visual .main-banner {
+  width: 100%;
+  height: 100%;
+}
+
+#visual .swiper-slide {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* ===============================
+   이미지 영역
+================================ */
+#visual .img-box {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* 어두운 그라데이션 오버레이 */
+#visual .img-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.55),
+    rgba(0, 0, 0, 0.15),
+    rgba(0, 0, 0, 0)
+  );
+  z-index: 1;
+}
+
+#visual .img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===============================
+   텍스트 박스
+================================ */
+#visual .text-box {
+  position: absolute;
+  top: 50%;
+  left: 12%;
+  transform: translateY(-50%);
+  z-index: 2;
+  color: #fff;
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  #visual .text-box {
+    left: 8%;
+  }
+}
+
+/* 상단 텍스트 */
+#visual .text-box h2 {
+  font-size: clamp(20px, 3vw, 32px);
+  font-weight: 700;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: all 0.8s ease;
+}
+
+/* 하단 텍스트 */
+#visual .text-box p {
+  font-size: clamp(26px, 4vw, 46px);
+  font-weight: 600;
+  letter-spacing: -1px;
+  line-height: 1.2;
+
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: all 0.8s ease 0.2s;
+}
+
+/* ===============================
+   활성 슬라이드 애니메이션
+================================ */
+#visual .swiper-slide-active .text-box h2,
+#visual .swiper-slide-active .text-box p {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ===============================
+   페이지네이션
+================================ */
+#visual .swiper-pagination {
+  bottom: 35px !important;
+}
+
+#visual .swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  background: transparent;
+  border: 2px solid #fff;
+  opacity: 0.8;
+  margin: 0 6px !important;
+  transition: all 0.3s;
+}
+
+#visual .swiper-pagination-bullet-active {
+  background: #fff;
+  opacity: 1;
+}
